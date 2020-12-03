@@ -25,9 +25,9 @@ puppet provider 为社区的贡献：
 
 ### Puppet Comparison
 
-Puppet | donut | padplus | wxwork
-:---|:---:|:---:| :---:
-支持账号|个人微信|个人微信|企业微信
+Puppet | donut | padplus | wxwork | rock
+:---|:---:|:---:| :---:| :---:
+支持账号|个人微信|个人微信|企业微信|个人微信
 **<消息>**|  |  |  |
 收发文本| ✅  | ✅  |✅
 收发个人名片| ✅  |✅   |✅
