@@ -4,3 +4,8 @@
 - 写一篇博客介绍这个新的puppet
 - 写一个 getting started 告诉开发者如何将这个 puppet 跑起来。
 
+
+puppet provider 为社区的贡献：
+1. 为每个wechaty contributor提供2个免费token
+2. 未申请开源激励计划的开发者，提供15天的免费测试token
+
