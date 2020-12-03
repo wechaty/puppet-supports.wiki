@@ -1,20 +1,20 @@
-Alpha Release
+## Alpha Release
 - 写一篇博客介绍这个新的puppet
 - 写一个 getting started 告诉开发者如何将这个 puppet 跑起来。
 
-Alpha Test
+## Alpha Test
 1. puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
 1. 基础测试： 在下面的表格中打勾
 
-Beta Test
-1. 压力测试： 通过 https://github.com/juzibot/wxwork-badcase
+## Beta Test
+1. 压力测试： 
 1. 产品测试： 
     1. 通过句子秒回的在线测试
     1. Friday Bot 连续正常工作一周
 
 必过内容须达到 100%，选过内容要通过90%
 
-Beta Release
+## Beta Release
 - 社区Release 公告
 
 puppet provider 为社区的贡献：
@@ -77,6 +77,8 @@ Puppet | donut | padplus | wxwork
 依赖协议|Windows|iPad| Windows|
 
 ## 压力测试
+
+通过 https://github.com/juzibot/wxwork-badcase
 
 | 项目名                   | 详情                                         | 状态 |
 | ------------------------ | -------------------------------------------- | ---- |
