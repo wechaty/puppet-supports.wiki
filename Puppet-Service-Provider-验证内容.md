@@ -3,9 +3,12 @@ Alpha Release
 - 写一个 getting started 告诉开发者如何将这个 puppet 跑起来。
 
 Alpha Test
-- puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
-- 通过自动化测试脚本： https://github.com/juzibot/wxwork-badcase
-- 通过句子秒回的在线测试
+1. puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
+1. 基础测试： 在下面的表格中打勾
+1. 压力测试： 通过 https://github.com/juzibot/wxwork-badcase
+1. 产品测试： 通过句子秒回的在线测试
+
+
 - 社区开发者的测试
 
 Beta Release
@@ -70,3 +73,15 @@ Puppet | donut | padplus | wxwork
 登出事件|✅|✅|✅
 主动退出登录|✅|✅|❌
 依赖协议|Windows|iPad| Windows|
+
+## 压力测试
+
+| 项目名                   | 详情                                         | 状态 |
+| ------------------------ | -------------------------------------------- | ---- |
+| crash                    | 崩溃，测扫码登录ready事件顺序是否正常        |      |
+| flood-message            | 群发消息，测大批量发消息是否都有回调         |      |
+| group-chat               | 群聊功能，测群加载人数，建群离群操作是否正常 |      |
+| loading                  | 加载，测加载时长，联系人和群的数量是否匹配   |      |
+| loading-lost-tag         | 测启动奔溃导致的标签备注丢失问题             |      |
+| receive-and-send-message | 测收发不同类型的消息都正常                   |      |
+| receive-small-image      | 测试是否有收不到小图片的情况                 |      |
