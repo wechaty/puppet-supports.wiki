@@ -4,10 +4,10 @@
 
 ## Alpha Test
 1. puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
-1. 基础测试： 在下面的表格中打勾
+1. 基础测试： 详情见 [Puppet List](#Puppet Comparison)
 
 ## Beta Test
-1. 压力测试： 
+1. 压力测试： 详情见 [压力测试内容](#压力测试内容)
 1. 产品测试： 
     1. 通过句子秒回的在线测试
     1. Friday Bot 连续正常工作一周
@@ -21,7 +21,9 @@ puppet provider 为社区的贡献：
 1. 为每个wechaty contributor提供2个免费token
 2. 未申请开源激励计划的开发者，提供15天的免费测试token
 
-## Puppet Comparison
+## 附录
+
+### Puppet Comparison
 
 Puppet | donut | padplus | wxwork
 :---|:---:|:---:| :---:
@@ -76,7 +78,7 @@ Puppet | donut | padplus | wxwork
 主动退出登录|✅|✅|❌
 依赖协议|Windows|iPad| Windows|
 
-## 压力测试
+### 压力测试内容
 
 通过 https://github.com/juzibot/wxwork-badcase
 
