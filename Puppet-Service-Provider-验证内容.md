@@ -9,8 +9,8 @@ Alpha Test
 Beta Test
 1. 压力测试： 通过 https://github.com/juzibot/wxwork-badcase
 1. 产品测试： 
-  1. 通过句子秒回的在线测试
-  2. Friday Bot 连续正常工作一周
+    1. 通过句子秒回的在线测试
+    1. Friday Bot 连续正常工作一周
 
 必过内容须达到 100%，选过内容要通过90%
 
