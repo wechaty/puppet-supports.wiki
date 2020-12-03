@@ -5,15 +5,15 @@ Alpha Release
 Alpha Test
 1. puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
 1. 基础测试： 在下面的表格中打勾
+
+Beta Test
 1. 压力测试： 通过 https://github.com/juzibot/wxwork-badcase
 1. 产品测试： 通过句子秒回的在线测试
 
-
-- 社区开发者的测试
+必过内容须达到 100%，选过内容要通过90%
 
 Beta Release
 - 社区Release 公告
-
 
 puppet provider 为社区的贡献：
 1. 为每个wechaty contributor提供2个免费token
