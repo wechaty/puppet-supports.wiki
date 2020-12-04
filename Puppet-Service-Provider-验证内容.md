@@ -74,7 +74,7 @@ Puppet | donut | padplus | wxwork | rock
 好友详情|✅|✅|✅|✅
 **<其他>**|  |   |
 登录事件|✅|✅|✅|✅
-扫码状态|❌|✅|❌|❌
+扫码状态|❌|✅|❌|✅
 登出事件|✅|✅|✅|❌
 主动退出登录|✅|✅|❌|✅
 依赖协议|Windows|iPad| Windows|iPad
