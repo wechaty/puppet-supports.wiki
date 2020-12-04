@@ -1,3 +1,5 @@
+# Puppet Service Provider Release Process
+
 ## Alpha Release
 - 写一篇博客介绍这个新的puppet
 - 写一个 getting started 告诉开发者如何将这个 puppet 跑起来。
