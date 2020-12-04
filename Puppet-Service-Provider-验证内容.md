@@ -4,6 +4,7 @@
 
 ## Alpha Test
 1. puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
+1. token 设置规范为：puppet_name_XXX
 1. 基础测试： 详情见 [Puppet List](#Puppet-Comparison)
 
 ## Beta Test
