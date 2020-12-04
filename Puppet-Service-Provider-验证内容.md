@@ -18,7 +18,7 @@
 ## Beta Release
 - 社区Release 公告
 
-puppet provider 为社区的贡献：
+## 致谢 puppet provider 为社区的贡献：
 1. 为每个wechaty contributor提供2个免费token
 2. 未申请开源激励计划的开发者，提供15天的免费测试token
 
