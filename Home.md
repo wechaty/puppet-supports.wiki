@@ -1,12 +1,13 @@
 # Puppet Service Provider Release Process
 
-## Alpha Release
-- 写一篇博客介绍这个新的puppet
-- 写一个 getting started 告诉开发者如何将这个 puppet 跑起来。
-
-## Alpha Test
+## Alpha Test Release
+1. 写一篇博客介绍这个新的puppet
+1. 写一个 getting started 告诉开发者如何将这个 puppet 跑起来。
 1. puppet service provider 的 token 要通过 api.chatie.io 发布，以最大化提升开发者社区体验。
 1. token 设置规范为：puppet_name_XXX
+
+## Alpha Test
+
 1. 基础测试： 详情见 [Basic Test](https://github.com/wechaty/puppet-service-providers/wiki/Basic-Test)
 
 ## Beta Test
